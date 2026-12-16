@@ -1,2 +1,7 @@
-# 2.-hospital-management-dashboard
-OPD, patient flow and doctor-wise load dashboard in Power BI.
+# Hospital Patient Dashboard
+
+OPD, patient flow and doctor-wise load dashboard.
+
+Tools: Power BI, DAX
+
+Key Finding: Tuesday OPD rush was 40% higher.
